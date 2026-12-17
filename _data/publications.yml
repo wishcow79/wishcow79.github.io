@@ -1,0 +1,95 @@
+# Newest first. Fields: year, title, authors, venue (omit for preprints), arxiv (id), doi, url (other link), note.
+# Math in $...$ is typeset with KaTeX.
+- year: 2026
+  title: "Hidden eigenvalues of matrices over the quaternions and other Cayley–Dickson algebras"
+  authors: "E. Shezifi, S. Vishkautsan"
+  arxiv: "2612.13949"
+  note: "preprint"
+- year: 2026
+  title: "Points with commuting coordinates over division rings"
+  authors: "A. Chapman, S. Vishkautsan"
+  arxiv: "2608.08316"
+  note: "preprint"
+- year: 2026
+  title: "Recurrence relations over division algebras"
+  authors: "A. Chapman, S. Vishkautsan"
+  venue: "Rend. Circ. Mat. Palermo (2) 76"
+  arxiv: "2509.17826"
+  doi: "10.1007/s12215-026-01541-4"
+- year: 2026
+  title: "General polynomials and eigenvalues over Cayley–Dickson algebras"
+  authors: "A. Chapman, I. Levin, S. Vishkautsan"
+  venue: "Commun. Math. 35 (2027), no. 2"
+  arxiv: "2607.23613"
+  doi: "10.46298/cm.18874"
+- year: 2025
+  title: "The field of iterates of a rational function"
+  authors: "F. Veneziano, S. Vishkautsan"
+  venue: "J. Théor. Nombres Bordeaux 37 (2025), no. 2, 691–709"
+  arxiv: "2404.04939"
+  doi: "10.5802/jtnb.1337"
+- year: 2024
+  title: "Roots and right factors of polynomials and left eigenvalues of matrices over Cayley–Dickson algebras"
+  authors: "A. Chapman, S. Vishkautsan"
+  venue: "Commun. Math. 33 (2025), no. 3"
+  arxiv: "2311.16704"
+  doi: "10.46298/cm.12613"
+- year: 2023
+  title: "Roots and critical points of polynomials over Cayley–Dickson algebras"
+  authors: "A. Chapman, A. Guterman, S. Vishkautsan, S. Zhilina"
+  venue: "Comm. Algebra 51 (2023), no. 4, 1355–1369"
+  arxiv: "2205.05605"
+  doi: "10.1080/00927872.2022.2134885"
+- year: 2022
+  title: "Roots and dynamics of octonion polynomials"
+  authors: "A. Chapman, S. Vishkautsan"
+  venue: "Commun. Math. 30 (2022), no. 2"
+  arxiv: "2108.00839"
+  doi: "10.46298/cm.9042"
+- year: 2021
+  title: "Fixed points of polynomials over division rings"
+  authors: "A. Chapman, S. Vishkautsan"
+  venue: "Bull. Aust. Math. Soc. 104 (2021), no. 2, 256–262"
+  arxiv: "2009.09793"
+  doi: "10.1017/S0004972721000113"
+- year: 2019
+  title: "Scarcity of finite orbits for rational functions over a number field"
+  authors: "J.K. Canci, S. Troncoso, S. Vishkautsan"
+  venue: "Acta Arith. 190 (2019), 221–237"
+  arxiv: "1711.04649"
+  doi: "10.4064/aa180210-4-12"
+- year: 2019
+  title: "Quadratic rational functions with a rational periodic critical point of period $3$"
+  authors: "S. Vishkautsan, with an appendix by M. Stoll"
+  venue: "J. Théor. Nombres Bordeaux 31 (2019), no. 1, 49–79"
+  arxiv: "1711.06345"
+  doi: "10.5802/jtnb.1068"
+- year: 2019
+  title: "Scarcity of cycles for rational functions over a number field"
+  authors: "J.K. Canci, S. Vishkautsan"
+  venue: "Trans. Amer. Math. Soc. 371 (2019), no. 1, 335–356"
+  arxiv: "1604.03965"
+  doi: "10.1090/tran/7217"
+- year: 2017
+  title: "Quadratic maps with a periodic critical point of period $2$"
+  authors: "J.K. Canci, S. Vishkautsan"
+  venue: "Int. J. Number Theory 13 (2017), no. 6, 1393–1417"
+  arxiv: "1510.04726"
+  doi: "10.1142/S1793042117500786"
+- year: 2016
+  title: "Residual periodicity on the Markoff surface"
+  authors: "S. Vishkautsan"
+  venue: "Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl. 27 (2016), 25–35"
+  arxiv: "1504.07099"
+  doi: "10.4171/RLM/720"
+- year: 2014
+  title: "Arithmetic dynamics on smooth cubic surfaces"
+  authors: "S. Vishkautsan"
+  venue: "New York J. Math. 20 (2014), 1–25"
+  arxiv: "1307.3205"
+  url: "http://nyjm.albany.edu/j/2014/20-1.html"
+- year: 2010
+  title: 'Simultaneous ping-pong partners in $\mathrm{PSL}_n(\mathbb{Z})$'
+  authors: "G. Soifer, S. Vishkautsan"
+  venue: "Comm. Algebra 38 (2010), no. 1, 288–301"
+  doi: "10.1080/00927870802570719"
