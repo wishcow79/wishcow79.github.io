@@ -1,5 +1,17 @@
-# Newest first. Fields: year, title, authors, venue (omit for preprints), arxiv (id), doi, url (other link), note.
+# Newest first. Year: publication year for published papers, arXiv year for preprints. Fields: year, title, authors, venue (omit for preprints), arxiv (id), doi, url (other link), note.
 # Math in $...$ is typeset with KaTeX.
+- year: 2027
+  title: "Recurrence relations over division algebras"
+  authors: "A. Chapman, S. Vishkautsan"
+  venue: "Rend. Circ. Mat. Palermo (2) 76 (2027), no. 1"
+  arxiv: "2509.17826"
+  doi: "10.1007/s12215-026-01541-4"
+- year: 2027
+  title: "General polynomials and eigenvalues over Cayley–Dickson algebras"
+  authors: "A. Chapman, I. Levin, S. Vishkautsan"
+  venue: "Commun. Math. 35 (2027), no. 2"
+  arxiv: "2607.23613"
+  doi: "10.46298/cm.18874"
 - year: 2026
   title: "Hidden eigenvalues of matrices over the quaternions and other Cayley–Dickson algebras"
   authors: "E. Shezifi, S. Vishkautsan"
@@ -10,30 +22,18 @@
   authors: "A. Chapman, S. Vishkautsan"
   arxiv: "2608.08316"
   note: "preprint"
-- year: 2026
-  title: "Recurrence relations over division algebras"
+- year: 2025
+  title: "Roots and right factors of polynomials and left eigenvalues of matrices over Cayley–Dickson algebras"
   authors: "A. Chapman, S. Vishkautsan"
-  venue: "Rend. Circ. Mat. Palermo (2) 76"
-  arxiv: "2509.17826"
-  doi: "10.1007/s12215-026-01541-4"
-- year: 2026
-  title: "General polynomials and eigenvalues over Cayley–Dickson algebras"
-  authors: "A. Chapman, I. Levin, S. Vishkautsan"
-  venue: "Commun. Math. 35 (2027), no. 2"
-  arxiv: "2607.23613"
-  doi: "10.46298/cm.18874"
+  venue: "Commun. Math. 33 (2025), no. 3"
+  arxiv: "2311.16704"
+  doi: "10.46298/cm.12613"
 - year: 2025
   title: "The field of iterates of a rational function"
   authors: "F. Veneziano, S. Vishkautsan"
   venue: "J. Théor. Nombres Bordeaux 37 (2025), no. 2, 691–709"
   arxiv: "2404.04939"
   doi: "10.5802/jtnb.1337"
-- year: 2024
-  title: "Roots and right factors of polynomials and left eigenvalues of matrices over Cayley–Dickson algebras"
-  authors: "A. Chapman, S. Vishkautsan"
-  venue: "Commun. Math. 33 (2025), no. 3"
-  arxiv: "2311.16704"
-  doi: "10.46298/cm.12613"
 - year: 2023
   title: "Roots and critical points of polynomials over Cayley–Dickson algebras"
   authors: "A. Chapman, A. Guterman, S. Vishkautsan, S. Zhilina"
