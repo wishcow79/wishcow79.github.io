@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Cycles of polynomials with integer coefficients
-summary: "A monic $P\\in\\mathbb{Z}[x]$ of degree $d$ has at most $d+5$ rational periodic points. With a note by Gerd Baron on integer polynomials with fixed points and two-cycles."
+summary: "A translation of an unpublished 1991 note by Gerd Baron: a monic $P\\in\\mathbb{Z}[x]$ of degree $d\\ge 2$ has at most $d$ rational periodic points, improving the bound $d+5$."
 date: 2016-05-25 11:29:51.000000000 +03:00
 type: post
 parent_id: '0'
@@ -28,57 +28,178 @@ author:
 permalink: "/2016/05/25/cycles-of-polynomials-with-integer-coefficients/"
 ---
 
-<p>During work on the article <a href="https://arxiv.org/abs/1604.03965">``Scarcity of cycles for rational functions over a number field''</a>, Jung Kyu Canci and I proved as a corollary that a rational function ${\phi:\mathbb{P}^1\rightarrow\mathbb{P}^1}$ defined over ${\mathbb{Q}}$ with everywhere good reduction has at most ${d+5}$ periodic points. As a special case, we remarked that a monic polynomial with integer coefficients has at most ${d+5}$ ${\mathbb{Q}}$-rational periodic points. It turns out that much better can be said, and that G. Baron proved in 1991 in an unpublished paper that such a polynomial has at most ${d+1}$ periodic points, including the point at infinity. I decided to translate the article from the original German, and bring it the mathematical community's attention. I marked in <span style="color:#ff0000;">red</span> additions made by me. Any mistakes are probably due to my translation.<br />
-<!--more--></p>
-<h1 align="center">About integer polynomials with fixed points and two-cycles</h1>
-<h3 align="center">Gerd Baron</h3>
-<p><span style="color:#ff0000;">Let ${P(x)}$ be an element in the polynomial ring ${R[x]}$, where ${R}$ is some commutative ring. For an element ${a\in{R}}$ one can define a sequence ${\left&lt;a_k\right&gt;}$ with ${a_1 = a}$ and ${a_{n + 1} = P (a_n)}$, for ${n\geq{2}}$. A <em>cycle</em> is a finite sequence ${(a_1,...,a_n)}$ such that ${P(a_i)=a_{i+1}}$ for ${1\leq{i}\leq{n-1}}$ and ${P(a_n)=a_1}$. The <em>length</em> of a cycle ${(a_1,...,a_n)}$ is ${n}$. Over the ring ${R=\mathbb{Z}}$ we say that a cycle ${(a_1,...,a_n)}$ is <em>integral</em> if ${a_i\in\mathbb{Z}}$ for any ${1\leq{i}\leq{n}}$, and <em>rational</em> if ${a_i\in\mathbb{Q}}$ for any ${1\leq{i}\leq{n}}$.</span></p>
-<p>W. Narkiewicz has shown that a polynomial ${P(x) \in \mathbb{Z}[x]}$ has no <span style="color:#ff0000;">[integral]</span> cycle of length more than two and conjectured also that <span style="color:#ff0000;">[integral]</span> cycles of length two can occur only if there is no fixed point. <span style="color:#ff0000;">[In particular, since monic polynomials in ${\mathbb{Z}[x]}$ can only have integral cycles, one concludes that monic polynomials in ${\mathbb{Z}[x]}$ have <em>rational</em> cycles of length at most ${2}$.]</span></p>
-<p><span style="color:#ff0000;"><strong>Question:</strong> Does there exist a polynomial ${P(x) \in \mathbb{Z}[x]}$, with a <span style="text-decoration:underline;">rational</span> cycle of length ${&gt;2}$?</span></p>
-<p>For the sake of completeness, we give an overview of the proof of the result of Narkiewicz.</p>
-<p><b>Theorem 1</b> <em> Let ${P(x) \in \mathbb{Z}[x]}$ and ${a \in \mathbb{Z}}$, and define the sequence ${\left&lt;a_k\right&gt;}$ with ${a_1 = a}$ and ${a_{n + 1} = P (a_n)}$. Then ${\left&lt;a_k\right&gt;}$ is either (1) pairwise distinct, (2) eventually constant [i.e., ${a_n}$ = ${a_m}$ for all ${n&gt;m}$, therefore, cycles of length 1, which are fixed points] or (3) finally alternating [i.e., ${a_{2m} \neq a_{2m + 1}}$, ${a_{2n + 1} = a_{2m + 1}}$, ${a_{2n}=a_{2m}}$ for all ${n&gt; m}$, i.e., two-cycles]. </em></p>
-<p><em>Proof:</em> ${a_{n+2} - a_{n+1} = P(a_{n + 1})-P(a_{n}) = (a_{n+1}-a_n)R_n}$ with ${R_n\in\mathbb{Z}}$. It follows by induction that ${a_{n + k + 1}-a_{n+k} = (a_{n + 1}-a_n)\prod{R_j}}$, where the product runs over all ${j}$ from ${n}$ to ${n + k-1}$.</p>
+<p>While working on the article <a href="https://arxiv.org/abs/1604.03965"><em>Scarcity of cycles for rational functions over a number field</em></a>, Jung Kyu Canci and I proved as a corollary that a rational function $\phi:\mathbb{P}^1\to\mathbb{P}^1$ of degree $d$ defined over $\mathbb{Q}$ with everywhere good reduction has at most $d+5$ periodic points. As a special case, a monic polynomial with integer coefficients has at most $d+5$ $\mathbb{Q}$-rational periodic points.</p>
+<!--more-->
+<p>It turns out that much more can be said: in an unpublished 1991 paper, G. Baron proved that such a polynomial has at most $d+1$ rational periodic points, counting the point at infinity. I translated the paper from the original German to bring it to the attention of the mathematical community. <span class="tn">Additions of mine are marked like this.</span> Any mistakes are probably due to my translation.</p>
+
+<div class="paper">
+<h2>About integer polynomials with fixed points and two-cycles</h2>
+<p class="byline">Gerd Baron</p>
+
+<div class="tn tn-block">
+<p>Let $P(x)\in R[x]$, where $R$ is a commutative ring. For $a\in R$ define the sequence $\langle a_k\rangle$ by $a_1=a$ and $a_{n+1}=P(a_n)$ for $n\ge 1$. A <em>cycle</em> is a finite sequence $(a_1,\dots,a_n)$ of distinct elements such that $P(a_i)=a_{i+1}$ for $1\le i\le n-1$ and $P(a_n)=a_1$; its <em>length</em> is $n$. Over $R=\mathbb{Z}$, a cycle $(a_1,\dots,a_n)$ is <em>integral</em> if every $a_i\in\mathbb{Z}$, and <em>rational</em> if every $a_i\in\mathbb{Q}$.</p>
+</div>
+
+<p>W. Narkiewicz has shown that a polynomial $P(x)\in\mathbb{Z}[x]$ has no <span class="tn">[integral]</span> cycle of length more than two, and conjectured that <span class="tn">[integral]</span> cycles of length two can occur only if there is no fixed point. <span class="tn">[In particular, for $\deg P\ge 2$ the rational periodic points of a monic $P\in\mathbb{Z}[x]$ are roots of the monic integer polynomial $P^{n}(x)-x$, hence integers; so monic polynomials in $\mathbb{Z}[x]$ have <em>rational</em> cycles of length at most $2$.]</span></p>
+
+<p class="tn"><strong>Question.</strong> Does there exist a polynomial $P(x)\in\mathbb{Z}[x]$ with a <em>rational</em> cycle of length $>2$?</p>
+
+<p>For the sake of completeness, we sketch the proof of Narkiewicz's result.</p>
+
+<div class="thm">
+<p><span class="thm-h">Theorem 1.</span> Let $P(x)\in\mathbb{Z}[x]$ and $a\in\mathbb{Z}$, and define $\langle a_k\rangle$ by $a_1=a$ and $a_{n+1}=P(a_n)$. Then $\langle a_k\rangle$ is either</p>
 <ol>
-<li>If ${a_n = a_{n + k}}$ for a pair ${n,k}$, then ${\langle{a_n}\rangle}$ is eventually periodic.</li>
-<li>In the special case ${k = 1}$ and ${a_{n+1} = a_n}$ the sequence is eventually constant.</li>
-<li>If ${k&gt; 1}$, then the following applies: ${a_{n+k+1}-a_{n + k} = a_{n+1}-a_n = a_{n+1}-a_n\prod{R_j}}$ where ${a_{n + 1}-a_n\neq{0}}$. So ${\prod R_j = 1}$ and ${R_j = \pm 1}$ for all relevant ${j}$. If all ${R_j = 1}$, then ${\sum (a_{n + j + 1} - a_{n+j}) = a_{n + k} - a_n = k(a_{n + 1}-a_n) = 0}$, a contradiction. So a ${R_j = -1}$ for some ${j}$, and ${a_{j + 2} - a_{j+1} = -(a_{j + 1} - a_{j}) = a_j - a_{j+1}}$, and therefore ${a_{j + 2} = a_j}$ and thus ${k = 2}$.</li>
+<li>pairwise distinct,</li>
+<li>eventually constant, i.e. $a_n=a_m$ for all $n>m$ (a cycle of length $1$: a fixed point), or</li>
+<li>eventually alternating, i.e. $a_{2m}\ne a_{2m+1}$, $a_{2n}=a_{2m}$ and $a_{2n+1}=a_{2m+1}$ for all $n>m$ (a two-cycle).</li>
 </ol>
-<p>$\Box$</p>
-<p><b>Corollary 2</b> <em> A polynomial ${P(x) \in \mathbb{Z}[x]}$ can only have <span style="color:#ff0000;">[integral]</span> cycles of length ${2}$ (two-cycles) and ${1}$ (fixed points). </em></p>
-<p>Next, we want to show that both can occur simultaneously and thus refute the conjecture by Narkiewicz.</p>
-<p><b>Theorem 3</b> <em> Let ${k, n}$ be natural numbers with ${2k &lt;n}$ and ${a_1, ..., a_k}$ pairwise distinct positive integers and ${R(x) \in \mathbb{Z}[x]}$ a (monic) polynomial. The (monic) polynomial ${P(x) = xR(x)\prod_{i=1}^k(x^2-a_i^2) -x}$ has the fixed point ${0}$, and the two-cycles ${(-a_i, a_i)}$, ${i\in\{1,...,k\}}$. </em></p>
-<p><b>Corollary 4</b> <em> For each ${k}$ with ${2k &lt; n}$ there are monic polynomials in ${\mathbb{Z}[x]}$ of degree ${n}$ with ${k}$ two-cycles and a fixed point. </em></p>
-<p><b>Theorem 5</b> <em> Let ${k, n}$ be natural numbers with ${k &lt; n}$ and ${a_1, ..., a_k}$ pairwise distinct integers other than zero and ${R(x) \in \mathbb{Z}[x]}$ a (monic) polynomial. Then the (monic) polynomial ${P(x) = xR (x) \prod_{i=1}^k (x-a_i) + x}$ has the fixed points ${0}$ and ${a_i}$, ${i\in\{1,...,k\}}$. </em></p>
-<p><b>Corollary 6</b> <em> For each ${k \leq n}$ there are monic polynomials in ${\mathbb{Z}[x]}$ of degree ${n}$ with ${k}$ fixed points. </em></p>
-<p><b>Theorem 7</b> <em> If a polynomial ${P(x) \in \mathbb{Z}[x]}$ has an <span style="color:#ff0000;">[integral]</span> two-cycle, then ${P(x)}$ has at most one fixed point. </em></p>
-<p><em>Proof:</em> Proof by contradiction. If ${P(x)}$ has the two-cycle ${(0, d)}$ and two distinct fixed points ${a,b}$ (in particular ${ab\neq{0}}$). Since ${P (a) = a, P (b) = b}$, the polynomial ${S(x) = P(x) -x}$ satisfies ${S(a) = S(b) = 0}$, and thus there exists a polynomial ${R(x)}$ such that ${S (x) = R(x) (x-a) (x-b)}$. Therefore ${P(x) = S(x) + x = R(x) (x-a) (x-b) + x}$. From ${P(0) = d = R(0)ab}$ it follows ${e = R (0) \neq 0, d = eab}$ and because ${0=P(d) = R(d)(d-a)(d-b) + d}$ also ${R(d)(eb-1)(ea-1) + e = 0}$. From the division chain ${e | R(d) | e}$ it therefore follows that ${ea-1 = \pm{1}}$ and ${eb-1 = \pm 1}$. Since ${ea\neq{0}}$ and ${eb\neq{0}}$ we get ${ea=eb=2}$ contradicting ${a\neq{b}}$. $\Box$</p>
-<p><b>Theorem 8</b> <em> <a name="thm4"></a> If ${P(x) \in \mathbb{Z}[x]}$ has two <span style="color:#ff0000;">[integral]</span> two-cycles ${(a, b)}$ and ${(c, d)}$, then ${a + b = c + d}$. </em></p>
-<p><em>Proof:</em> Since ${P(a) = b}$ and ${P(b) = a}$ then the polynomial ${S(x) = P(x) + x - (a + b)}$ satisfies ${S(a) = S(b) = 0}$. Therefore there exists a polynomial ${R(x)}$ such that ${S(x) = R(x)(x-a)(x-b)}$. So ${P(x) = S(x) - x + a + b = R(x) (x-a) (x-b) - x + a + b}$. The polynomial ${Q(x) = P (P (x))}$ has the fixed points ${a, b, c, d}$. Because of the shape of ${P(x)}$, we get</p>
-<p>$Q(x) = R (P (x)) (P (x)-a) (P (x) -b) - P (x) + a + b = $<br />
-$= R (P (x)) (R (x) (x-a) (x-b) -x + b) (R(x) (x-a) (x-b) -x + a) $<br />
-$\quad -R(x) (x-a) (x-b) + x. $</p>
-<p>The polynomial ${Q_1 (x) = Q (x) -x}$ has the roots ${a, b, c, d}$. So ${Q_1 (x) = [R(P(x))(R(x)(x-a) -1)(R(x)(x-b) -1) -R (x)](x-a)(x-b)}$. From ${Q_1 (c) = 0}$ it follows that ${R(d)(R(c)(c-a) -1) (R(c) (c-b) -1) -R(c) = 0}$ and from ${Q_1(d) = 0}$ it follows that ${R(c)(R(d)(d-a) -1)(R(d)(d-b) -1)-R (d) = 0}$. With ${A = (R(c) (c-a) -1) (R(c) (c-b) -1) (R (d) (d-a) -1) (R (d) (d-b) -1)}$ we get ${R (d) (A-1) = R (c) (A-1) = 0}$. Thus, either both ${R(d)}$ and ${R(c)}$ are ${0}$, or ${A=1}$. From ${R (c) = R (d) = 0}$ follows ${P(c) = - c + a + b = d}$, and thus ${a + b = c + d}$ (remark that we only needed ${R(c)=0}$). If ${A = 1}$ we get ${R(c)(c-a) -1 =  1}$, etc. From ${R(c)(c-a) -1 = R(c)(c-b) -1}$ follows ${R(d)(d-a) -1 = R(d)(d-b) -1}$ and ${R(c)(a-b) = R(d)(a-b) = 0}$, so ${R(c) = R(d) = 0}$, a contradiction (as before). From ${R(c)(c-a) -1 \neq R(c)(c-b) -1}$ follows ${R (d) (d-a) -1 \neq R (d) (d-b) -1}$ and therefore each one of two expressions equal to ${-1}$. But it follows again that ${R (c) = R (d) = 0}$, a contradiction. $\Box$</p>
-<p><b>Corollary 9</b> <em> If ${P(x) \in \mathbb{Z}[x]}$ has the <span style="color:#ff0000;">[integral]</span> two-cycles ${(a_i,b_i)}$ (${1\leq{i}\leq{k}}$) with fixed ${c}$ such that ${a_i + b_i = c}$ for all ${1\leq{i}\leq{k}}$, then ${P(x)}$ is of the form ${ P (x) = R(x) \prod (x-a_i) (x-b_i) -x + c}$ where ${R(x) \in \mathbb{Z}[x]}$. ${P(x)}$ is monic iff ${R(x)}$ is monic. </em></p>
-<p><b>Definition 10</b> <em> Two polynomials ${P(x), Q(x) \in \mathbb{Z}[x] }$ are called <em>equivalent</em> <span style="color:#ff0000;">[(over ${\mathbb{Z}}$)]</span> if there exists ${f\in\mathbb{Z}}$, so that ${Q (x) = P (x + f) - f}$. </em></p>
-<p><b>Corollary 11</b> <em> If ${c}$ is even, i.e., ${(a_i + b_i) / 2 \in \mathbb{Z}[x]}$, then ${P(x)}$ is equivalent to ${R(x) \prod (x^2-\tilde{a}_i^2) -x}$ with the cycles ${(-\tilde{a}_i, \tilde{a}_i)}$, ${i\in\{1,...,k\}}$. </em></p>
-<p><em>Proof:</em> Take ${f=c/2}$. $\Box$</p>
-<p><b>Theorem 12</b> <em> If ${P(x)}$ has the <span style="color:#ff0000;">[integral]</span> two-cycle ${(a, b)}$ and the fixed point ${e}$, then ${2e = a + b}$. </em></p>
-<p><em>Proof:</em> Analogous to the proof of Theorem~<a href="#thm4">8</a>. $\Box$</p>
-<p><b>Corollary 13</b> <em> If ${P(x)}$ has the <span style="color:#ff0000;">[integral]</span> two-cycle ${(a, b)}$ with ${a + b}$ odd, then ${P(x)}$ has no <span style="color:#ff0000;">[integral]</span> fixed point. </em></p>
-<p>Exactly one of the following cases occurs: (where ${P(x)}$ is monic exactly when ${R(x)}$ is monic).</p>
+</div>
+
+<div class="proof">
+<p><em>Proof.</em> Since $x-y$ divides $P(x)-P(y)$ in $\mathbb{Z}[x,y]$,</p>
+$$a_{n+2}-a_{n+1}=P(a_{n+1})-P(a_n)=(a_{n+1}-a_n)\,R_n,\qquad R_n\in\mathbb{Z}.$$
+<p>By induction,</p>
+$$a_{n+k+1}-a_{n+k}=(a_{n+1}-a_n)\prod_{j=n}^{n+k-1}R_j .$$
+<ol>
+<li>If $a_n=a_{n+k}$ for some $n$ and $k\ge 1$, then $\langle a_k\rangle$ is eventually periodic. <span class="tn">[Take $k$ minimal.]</span></li>
+<li>If $k=1$, i.e. $a_{n+1}=a_n$, the sequence is eventually constant.</li>
+<li>If $k>1$, then $a_{n+1}\ne a_n$ and $a_{n+k+1}=a_{n+1}$, so
+$$a_{n+1}-a_n=a_{n+k+1}-a_{n+k}=(a_{n+1}-a_n)\prod_{j=n}^{n+k-1}R_j .$$
+Hence $\prod_j R_j=1$, and $R_j=\pm1$ for all these $j$. If all $R_j=1$, then all consecutive differences are equal and
+$$0=a_{n+k}-a_n=\sum_{i=0}^{k-1}\left(a_{n+i+1}-a_{n+i}\right)=k\,(a_{n+1}-a_n),$$
+a contradiction. So $R_j=-1$ for some $j$, which gives $a_{j+2}-a_{j+1}=-(a_{j+1}-a_j)$, i.e. $a_{j+2}=a_j$. Since $a_j$ lies on the cycle and $k$ is minimal, $k=2$.</li>
+</ol>
+<p class="qed">$\square$</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Corollary 2.</span> A polynomial $P(x)\in\mathbb{Z}[x]$ can only have <span class="tn">[integral]</span> cycles of length $1$ (fixed points) and $2$ (two-cycles).</p>
+</div>
+
+<p>Next we show that both can occur simultaneously, which refutes Narkiewicz's conjecture.</p>
+
+<div class="thm">
+<p><span class="thm-h">Theorem 3.</span> Let $k,n$ be natural numbers with $2k &lt; n$, let $a_1,\dots,a_k$ be pairwise distinct positive integers, and let $R(x)\in\mathbb{Z}[x]$ be a (monic) polynomial. The (monic) polynomial</p>
+$$P(x)=x\,R(x)\prod_{i=1}^{k}\left(x^2-a_i^2\right)-x$$
+<p>has the fixed point $0$ and the two-cycles $(-a_i,a_i)$, $1\le i\le k$.</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Corollary 4.</span> For each $k$ with $2k &lt; n$ there are monic polynomials in $\mathbb{Z}[x]$ of degree $n$ with $k$ two-cycles and a fixed point.</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Theorem 5.</span> Let $k,n$ be natural numbers with $k &lt; n$, let $a_1,\dots,a_k$ be pairwise distinct nonzero integers, and let $R(x)\in\mathbb{Z}[x]$ be a (monic) polynomial. Then the (monic) polynomial</p>
+$$P(x)=x\,R(x)\prod_{i=1}^{k}(x-a_i)+x$$
+<p>has the fixed points $0$ and $a_i$, $1\le i\le k$.</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Corollary 6.</span> For each $k\le n$ there are monic polynomials in $\mathbb{Z}[x]$ of degree $n$ with $k$ fixed points.</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Theorem 7.</span> If a polynomial $P(x)\in\mathbb{Z}[x]$ has an <span class="tn">[integral]</span> two-cycle, then $P(x)$ has at most one <span class="tn">[integral]</span> fixed point.</p>
+</div>
+
+<div class="proof">
+<p><em>Proof.</em> Suppose not. <span class="tn">[Replacing $P$ by an equivalent polynomial (Definition 10) we may assume the two-cycle contains $0$.]</span> So $P(x)$ has the two-cycle $(0,d)$ and two distinct fixed points $a,b$; in particular $ab\ne0$. The polynomial $S(x)=P(x)-x$ satisfies $S(a)=S(b)=0$, so $S(x)=R(x)(x-a)(x-b)$ with $R(x)\in\mathbb{Z}[x]$, and</p>
+$$P(x)=R(x)(x-a)(x-b)+x.$$
+<p>From $d=P(0)=R(0)\,ab$ we get $e:=R(0)\ne0$ and $d=eab$. Then $d-a=a(eb-1)$ and $d-b=b(ea-1)$, so</p>
+$$0=P(d)=R(d)(d-a)(d-b)+d$$
+<p>gives, after dividing by $ab$,</p>
+$$R(d)(eb-1)(ea-1)+e=0.$$
+<p>Since $R(d)\equiv R(0)=e\pmod d$ and $e\mid d$, we have $e\mid R(d)$; the last equation gives $R(d)\mid e$. Hence $R(d)=\pm e$ and $(ea-1)(eb-1)=\mp1$, so $ea-1=\pm1$ and $eb-1=\pm1$. Since $ea\ne0$ and $eb\ne0$, we get $ea=eb=2$, contradicting $a\ne b$. <span class="qed">$\square$</span></p>
+</div>
+
+<div class="thm" id="thm8">
+<p><span class="thm-h">Theorem 8.</span> If $P(x)\in\mathbb{Z}[x]$ has two <span class="tn">[integral]</span> two-cycles $(a,b)$ and $(c,d)$, then $a+b=c+d$.</p>
+</div>
+
+<div class="proof">
+<p><em>Proof.</em> Since $P(a)=b$ and $P(b)=a$, the polynomial $S(x)=P(x)+x-(a+b)$ satisfies $S(a)=S(b)=0$, so $S(x)=R(x)(x-a)(x-b)$ with $R(x)\in\mathbb{Z}[x]$, and</p>
+$$P(x)=R(x)(x-a)(x-b)-x+a+b.$$
+<p>The polynomial $Q(x)=P(P(x))$ has the fixed points $a,b,c,d$. Because of the shape of $P(x)$,</p>
+$$\begin{aligned}
+Q(x)&=R(P(x))\,\bigl(P(x)-a\bigr)\bigl(P(x)-b\bigr)-P(x)+a+b\\
+&=R(P(x))\,\bigl(R(x)(x-a)(x-b)-x+b\bigr)\bigl(R(x)(x-a)(x-b)-x+a\bigr)\\
+&\qquad-R(x)(x-a)(x-b)+x.
+\end{aligned}$$
+<p>Since $R(x)(x-a)(x-b)-x+b=(x-b)\bigl(R(x)(x-a)-1\bigr)$ and similarly with $a$ and $b$ exchanged, the polynomial $Q_1(x)=Q(x)-x$ factors as</p>
+$$Q_1(x)=\Bigl[R(P(x))\bigl(R(x)(x-a)-1\bigr)\bigl(R(x)(x-b)-1\bigr)-R(x)\Bigr](x-a)(x-b).$$
+<p>Since $c,d\notin\{a,b\}$, $P(c)=d$ and $P(d)=c$, the conditions $Q_1(c)=0$ and $Q_1(d)=0$ give</p>
+$$R(d)\,\alpha=R(c),\qquad R(c)\,\beta=R(d),$$
+<p>where</p>
+$$\begin{aligned}\alpha&=\bigl(R(c)(c-a)-1\bigr)\bigl(R(c)(c-b)-1\bigr),\\ \beta&=\bigl(R(d)(d-a)-1\bigr)\bigl(R(d)(d-b)-1\bigr).\end{aligned}$$
+<p>With $A=\alpha\beta$ we get $R(d)(A-1)=R(c)(A-1)=0$. So either $R(c)=R(d)=0$, or $A=1$.</p>
 <ul>
-<li>Let ${P(x)}$ have the fixed points ${a_i}$, ${i\in\{1,...,k\}}$, then ${P(x) = R(x) \prod (x-a_i) + x}$. If ${k&gt;2}$, then ${P(x)}$ has no <span style="color:#ff0000;">[integral]</span> two-cycle.</li>
-<li>Let ${P(x)}$ have the ${k}$ <span style="color:#ff0000;">[integral]</span> two-cycles ${(a_i, b_i)}$, ${i\in\{1,...,k\}}$, then ${a_i + b_i = c}$ (fixed) and ${P(x) = R(x) \prod (x-a_i) (x-b_i) -x + c}$.
-<ul>
-<li>If ${c}$ is even, then ${P(x)}$ is equivalent to ${Q(x) = R(x) \prod (x^2-d_i^2) -x}$ with the ${k}$ two-cycles ${(-d_i, d_i)}$, ${i\in\{1,...,k\}}$.</li>
-<li>If ${c}$ is odd, then ${P(x)}$ is equivalent to ${Q(x) = R(x) \prod (x^2 + x-d_i^2+d_i) -x}$ with the ${k}$ two-cycles ${(-d_i + 1, d_i)}$, ${i\in\{1,...,k\}}$.</li>
-</ul>
+<li>If $R(c)=0$, then $P(c)=-c+a+b=d$, so $a+b=c+d$. (Only $R(c)=0$ was needed.)</li>
+<li>If $A=1$, then $\alpha=\beta=\pm1$, and each of the four factors is $\pm1$.
+  <ul>
+  <li>If $\alpha=1$, the two factors of $\alpha$ are equal: $R(c)(c-a)=R(c)(c-b)$, so $R(c)(a-b)=0$ and $R(c)=0$. We are in the previous case.</li>
+  <li>If $\alpha=-1$, one factor of $\alpha$ equals $-1$, say $R(c)(c-a)-1=-1$. Then $R(c)(c-a)=0$, so $R(c)=0$ and both factors equal $-1$, contradicting $\alpha=-1$.</li>
+  </ul>
 </li>
-<li>Let ${P(x)}$ have a fixed point ${c\in\mathbb{Z}}$ and ${k}$ <span style="color:#ff0000;">[integral]</span> two-cycles ${(a_i, b_i)}$,${i\in\{1,...,k\}}$, so that ${a_i + b_i = 2c}$, for ${i\in\{1,...,k\}}$, and ${P(x) = R(x)(x-c) \prod (x-a_i) (x-b_i) -x + 2c}$.
-<ul>
-<li>${P(x)}$ is equivalent to ${Q(x) = [R(x) \prod (x^2-d_i^2) -1]x}$ with the fixed point ${0}$ and the ${k}$ two-cycles ${(-di, di)}$.</li>
 </ul>
+<p>In every case $a+b=c+d$. <span class="qed">$\square$</span></p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Corollary 9.</span> If $P(x)\in\mathbb{Z}[x]$ has the <span class="tn">[integral]</span> two-cycles $(a_i,b_i)$, $1\le i\le k$, with $a_i+b_i=c$ for all $i$ ($c$ fixed), then</p>
+$$P(x)=R(x)\prod_{i=1}^{k}(x-a_i)(x-b_i)-x+c,\qquad R(x)\in\mathbb{Z}[x].$$
+<p>$P(x)$ is monic if and only if $R(x)$ is monic.</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Definition 10.</span> Two polynomials $P(x),Q(x)\in\mathbb{Z}[x]$ are called <em>equivalent</em> <span class="tn">[over $\mathbb{Z}$]</span> if there is $f\in\mathbb{Z}$ such that $Q(x)=P(x+f)-f$.</p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Corollary 11.</span> If $c$ is even, i.e. $(a_i+b_i)/2\in\mathbb{Z}$, then $P(x)$ is equivalent to</p>
+$$\tilde R(x)\prod_{i=1}^{k}\left(x^2-\tilde a_i^2\right)-x,\qquad \tilde R(x)=R(x+c/2),\ \ \tilde a_i=a_i-c/2,$$
+<p>with the two-cycles $(-\tilde a_i,\tilde a_i)$, $1\le i\le k$.</p>
+</div>
+
+<div class="proof">
+<p><em>Proof.</em> Take $f=c/2$. <span class="qed">$\square$</span></p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Theorem 12.</span> If $P(x)\in\mathbb{Z}[x]$ has the <span class="tn">[integral]</span> two-cycle $(a,b)$ and the <span class="tn">[integral]</span> fixed point $e$, then $2e=a+b$.</p>
+</div>
+
+<div class="proof">
+<p><em>Proof.</em> Analogous to the proof of <a href="#thm8">Theorem 8</a>. <span class="tn">[With $P$ and $Q_1$ as there, $Q_1(e)=0$ and $P(e)=e$ give $R(e)\bigl[(R(e)(e-a)-1)(R(e)(e-b)-1)-1\bigr]=0$. If $R(e)=0$, then $e=P(e)=-e+a+b$. Otherwise both factors are $1$ (then $R(e)(e-a)=R(e)(e-b)$, so $a=b$) or both are $-1$ (then $R(e)(e-a)=0$, so $R(e)=0$); both are impossible.]</span> <span class="qed">$\square$</span></p>
+</div>
+
+<div class="thm">
+<p><span class="thm-h">Corollary 13.</span> If $P(x)\in\mathbb{Z}[x]$ has the <span class="tn">[integral]</span> two-cycle $(a,b)$ with $a+b$ odd, then $P(x)$ has no <span class="tn">[integral]</span> fixed point.</p>
+</div>
+
+<h3>Summary</h3>
+<p>Exactly one of the following cases occurs (and $P(x)$ is monic exactly when $R(x)$ is monic).</p>
+<ol class="cases">
+<li><strong>Only fixed points.</strong> $P(x)$ has the fixed points $a_1,\dots,a_k$ and no <span class="tn">[integral]</span> two-cycle. Then
+$$P(x)=R(x)\prod_{i=1}^{k}(x-a_i)+x.$$
+By Theorem 7 this is the only possible case when $k\ge2$.</li>
+<li><strong>Only two-cycles.</strong> $P(x)$ has the $k$ <span class="tn">[integral]</span> two-cycles $(a_i,b_i)$ and no fixed point. Then $a_i+b_i=c$ is independent of $i$, and
+$$P(x)=R(x)\prod_{i=1}^{k}(x-a_i)(x-b_i)-x+c.$$
+  <ul>
+  <li>If $c$ is even, $P(x)$ is equivalent to $Q(x)=R(x)\prod_{i}\left(x^2-d_i^2\right)-x$, with the two-cycles $(-d_i,d_i)$.</li>
+  <li>If $c$ is odd, $P(x)$ is equivalent to $Q(x)=R(x)\prod_{i}\left(x^2-x+d_i-d_i^2\right)-x+1$, with the two-cycles $(1-d_i,d_i)$.</li>
+  </ul>
 </li>
-</ul>
-<p><span style="color:#ff0000;"><b>Corollary 14</b> </span><em><span style="color:#ff0000;"> A polynomial ${P(x) \in \mathbb{Z}[x]}$ of degree ${d}$ has at most ${d}$ integral periodic points. A monic polynomial ${P(x) \in \mathbb{Z}[x]}$ of degree ${d}$ has at most ${d}$ rational periodic points.</span> </em><br />
-</body></html></p>
+<li><strong>A fixed point and two-cycles.</strong> $P(x)$ has the fixed point $c\in\mathbb{Z}$ and the $k\ge1$ <span class="tn">[integral]</span> two-cycles $(a_i,b_i)$. Then $a_i+b_i=2c$ for all $i$, and
+$$P(x)=R(x)(x-c)\prod_{i=1}^{k}(x-a_i)(x-b_i)-x+2c.$$
+$P(x)$ is equivalent to $Q(x)=\left[R(x)\prod_{i}\left(x^2-d_i^2\right)-1\right]x$, with the fixed point $0$ and the two-cycles $(-d_i,d_i)$.</li>
+</ol>
+<p>(In the equivalent forms, $R(x)$ stands for a translate $R(x+f)$, which is monic exactly when $R(x)$ is.)</p>
+
+<div class="thm tn-thm">
+<p><span class="thm-h">Corollary 14.</span> <span class="tn">A polynomial $P(x)\in\mathbb{Z}[x]$ of degree $d\ge2$ has at most $d$ integral periodic points. Consequently a monic polynomial $P(x)\in\mathbb{Z}[x]$ of degree $d\ge2$ has at most $d$ rational periodic points, or $d+1$ counting the point at infinity.</span></p>
+</div>
+
+<div class="proof">
+<p><em>Proof.</em> <span class="tn">In the three cases above, the $k$, $2k$ and $2k+1$ periodic points are roots of $P(x)-x$, $P(x)+x-c$ and $P(x)+x-2c$ respectively, each a polynomial of degree $d$. For monic $P$ every rational periodic point is integral.</span> <span class="qed">$\square$</span></p>
+</div>
+</div>
