@@ -1,52 +1,52 @@
 # Lecture courses. Semesters: a = fall, b = spring; the year is the one in which
-# the academic year ends (2018a = fall 2017, 2018b = spring 2018).
+# the academic year starts (2017a = fall 2017, 2017b = spring 2018).
 # Group each course by audience, oldest semester first.
 - course: "Calculus 1"
   audiences:
-    - {who: "Life sciences", terms: "2018a, 2019a, 2020a"}
-    - {who: "Computer science (extended)", terms: "2021a, 2025a"}
+    - {who: "Life sciences", terms: "2017a, 2018a, 2019a"}
+    - {who: "Computer science (extended)", terms: "2020a, 2024a"}
 - course: "Calculus 2"
   audiences:
-    - {who: "Life sciences", terms: "2018b, 2019b, 2022b"}
-    - {who: "Computer science (extended)", terms: "2020a, 2025a"}
+    - {who: "Life sciences", terms: "2017b, 2018b, 2021b"}
+    - {who: "Computer science (extended)", terms: "2019a, 2024a"}
 - course: "Introduction to calculus"
   audiences:
-    - {who: "Life sciences (extended)", terms: "2022a"}
-    - {who: "Computer science", terms: "2025a"}
+    - {who: "Life sciences (extended)", terms: "2021a"}
+    - {who: "Computer science", terms: "2024a"}
 - course: "Linear algebra"
   audiences:
-    - {who: "Computer science", terms: "2018b, 2019b, 2020b, 2022a"}
-    - {who: "Biology", terms: "2022a, 2025a"}
-    - {who: "Economics", terms: "2023a, 2027a"}
-    - {who: "Mathematics education (Linear algebra 1 and 2)", terms: "2021a, 2021b"}
+    - {who: "Computer science", terms: "2017b, 2018b, 2019b, 2021a"}
+    - {who: "Life sciences", terms: "2021a, 2024a"}
+    - {who: "Economics", terms: "2022a, 2026a"}
+    - {who: "Mathematics education (Linear algebra 1 and 2)", terms: "2020a, 2020b"}
 - course: "Discrete mathematics"
   audiences:
-    - {who: "Computer science", terms: "2021a, 2021b, 2022a, 2022b, 2023a, 2023b, 2024a"}
-    - {who: "Biology", terms: "2025b, 2026b, 2027b"}
+    - {who: "Computer science", terms: "2020a, 2020b, 2021a, 2021b, 2022a, 2022b, 2023a"}
+    - {who: "Life sciences", terms: "2024b, 2025b, 2026b"}
 - course: "Modern algebra"
   audiences:
-    - {who: "Computer science", terms: "2018a, 2019b, 2020b, 2021a, 2022a, 2023a, 2023b, 2027a, 2027b"}
+    - {who: "Computer science", terms: "2017a, 2018b, 2019b, 2020a, 2021a, 2022a, 2022b, 2026a, 2026b"}
 - course: "Logic"
   audiences:
-    - {who: "Computer science", terms: "2023a, 2024a, 2024b, 2025a, 2025b"}
+    - {who: "Computer science", terms: "2022a, 2023a, 2023b, 2024a, 2024b"}
 - course: "Introduction to probability"
   audiences:
-    - {who: "Computer science", terms: "2023b, 2024b"}
+    - {who: "Computer science", terms: "2022b, 2023b"}
 - course: "Topics in computability and complexity"
   audiences:
-    - {who: "Computer science", terms: "2026b, 2027b"}
+    - {who: "Computer science", terms: "2025b, 2026b"}
 - course: "Differential equations"
   audiences:
-    - {who: "Life sciences", terms: "2023b"}
+    - {who: "Life sciences", terms: "2022b"}
 - course: "Numerical methods"
   audiences:
-    - {who: "Water sciences", terms: "2023b"}
+    - {who: "Water sciences", terms: "2022b"}
 - course: "Fourier analysis"
   audiences:
-    - {who: "Mathematics education", terms: "2024b"}
+    - {who: "Mathematics education", terms: "2023b"}
 - course: "Selected topics in mathematics"
   audiences:
-    - {who: "Mathematics education", terms: "2024a"}
+    - {who: "Mathematics education", terms: "2023a"}
 - course: "Software project"
   audiences:
-    - {who: "Computer science", terms: "2018b"}
+    - {who: "Computer science", terms: "2017b"}
