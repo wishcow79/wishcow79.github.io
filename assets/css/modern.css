@@ -60,3 +60,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 ol.pubs .pl{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px;font-size:14px}
 ol.pubs .pl a{text-decoration:none}
 ol.pubs .pl a:hover{text-decoration:underline}
+article .content .katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0}
+article .paper{margin-top:44px;padding-top:36px;border-top:1px solid var(--rule)}
+article .paper>h2{text-align:center;font-size:clamp(26px,3.4vw,34px);line-height:1.2;margin:0}
+article .paper .byline{text-align:center;font-family:Spectral,serif;font-size:19px;color:var(--mut);margin:10px 0 32px}
+article .paper h3{font-size:24px}
+.thm{margin:24px 0;padding:14px 18px;background:var(--band);border-left:3px solid var(--acc);border-radius:0 8px 8px 0}
+.thm>p:first-child{margin-top:0}.thm>p:last-child,.thm>ol:last-child{margin-bottom:0}
+.thm-h{font-weight:600;font-style:normal}
+.thm>p,.thm li{font-style:italic}
+.thm .tn{font-style:italic}
+.proof{margin:0 0 24px}
+.proof .qed{float:right;margin-left:12px}
+.proof>p.qed{float:none;text-align:right;margin:-8px 0 0}
+.tn{color:light-dark(#b1361e,#ff9e85)}
+.tn-block{margin:0 0 20px;padding:12px 16px;border:1px dashed color-mix(in srgb,currentColor 40%,transparent);border-radius:8px}
+.tn-block>p{margin:0}
+ol.cases>li{margin-bottom:14px}
