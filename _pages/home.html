@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-{% assign cs = '<a href="https://cs.telhai.ac.il/">Department of Computer Science</a>' %}
+{% assign cs = '<a href="https://www.telhai.ac.il/BSc_%D7%9E%D7%93%D7%A2%D7%99_%D7%94%D7%9E%D7%97%D7%A9%D7%91">Department of Computer Science</a>' %}
 {% assign eng = '<a href="https://www.telhai.ac.il/node/7543">Faculty of Engineering and Advanced Computing</a>' %}
 {% assign uni = '<a href="https://www.telhai.ac.il">Tel-Hai University of Kiryat Shmona in the Galilee</a>' %}
 <section class="wrap hero">
@@ -58,25 +58,31 @@ redirect_from:
 {% endfor %}</ol>
 </div></section>
 
-<section id="talks" class="band"><div class="wrap">
-<h2 style="margin-bottom:24px">Talks, code &amp; popular science</h2>
+<section id="popular" class="band"><div class="wrap two">
+<div><h2>Popular science</h2><p class="k">Writing about mathematics for a general audience.</p></div>
+<ol class="pubs">
+<li><span class="yr">2026</span><div><span class="t" lang="he">כמה זה אינסוף?</span><span class="m">A. Chapman, S. Vishkautsan. <i>Alaxon</i>, July 2026 (Hebrew). The history of infinity, from Zeno's paradoxes to Cantor's different sizes of infinity.</span><span class="pl"><a href="https://alaxon.co.il/article/כמה-זה-אינסוף/">Read on Alaxon</a></span></div></li>
+</ol>
+</div></section>
+
+<section id="talks" class="band alt"><div class="wrap">
+<h2 style="margin-bottom:24px">Talks &amp; code</h2>
 <div class="cards">
 <div class="card"><h3>Doubling numbers: Cayley–Dickson algebras and their applications</h3><p>Pecha Kucha talk, AI Engineering, Tel-Hai University, December 2026.</p><a href="{{ '/files/doubling-numbers-pecha-kucha-dec-2026.pdf' | relative_url }}">Slides (PDF)</a></div>
-<div class="card"><h3 lang="he">כמה זה אינסוף?</h3><p>Popular science article with Adam Chapman on the history of infinity, from Zeno's paradoxes to Cantor's different sizes of infinity. Alaxon, July 2026 (Hebrew).</p><a href="https://alaxon.co.il/article/כמה-זה-אינסוף/">Read on Alaxon</a></div>
 <div class="card"><h3>Residual periodicity on algebraic varieties</h3><p>Talk slides, Tel Aviv.</p><a href="https://www.dropbox.com/s/jtkz4z6yashijxn/tel-aviv%20feb5%20-%20handout.pdf">Slides (PDF)</a></div>
 <div class="card"><h3>Magma code for cubic surfaces</h3><p>Supporting Magma code for the article "Arithmetic dynamics on smooth cubic surfaces".</p><a href="https://www.dropbox.com/s/2pogb3fxj1qhmsl/magma_code_for_article.zip">Download (zip)</a></div>
 <div class="card"><h3>PhD thesis</h3><p>Residual periodicity on algebraic varieties, Bar-Ilan University, 2013.</p><a href="https://www.dropbox.com/s/owhthfjlx5s2lq3/phdthesis.pdf">Thesis (PDF)</a></div>
 </div>
 </div></section>
 
-<section id="notes" class="band alt"><div class="wrap two">
+<section id="notes" class="band"><div class="wrap two">
 <div><h2>Notes</h2><p class="k">Short mathematical posts.</p></div>
 <div class="cards">
 {% for post in site.posts %}<div class="card"><p class="k">{{ post.date | date: "%-d %B %Y" }}</p><h3>{{ post.title }}</h3><p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 35 }}</p><a href="{{ post.url | relative_url }}">Read</a></div>
 {% endfor %}</div>
 </div></section>
 
-<section id="contact" class="band"><div class="wrap two">
+<section id="contact" class="band alt"><div class="wrap two">
 <div><h2>Contact</h2></div>
 <div>
 <p class="lead">wishcow at gmail dot com<br>wishcow at telhai dot ac dot il</p>
