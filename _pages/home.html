@@ -74,14 +74,21 @@ redirect_from:
 </div>
 </div></section>
 
-<section id="notes" class="band"><div class="wrap two">
+<section id="teaching" class="band"><div class="wrap two">
+<div><h2>Teaching</h2><p class="k">Lecture courses at Tel-Hai since 2017. Semesters: a = fall, b = spring, labelled by the year the academic year ends (2018a = fall 2017). Earlier, at Bar-Ilan: Game theory, 2013b.</p></div>
+<ul class="teach">
+{% for c in site.data.teaching %}<li><span class="t">{{ c.course }}</span>{% for a in c.audiences %}<span class="m"><b>{{ a.who }}</b> {{ a.terms }}</span>{% endfor %}</li>
+{% endfor %}</ul>
+</div></section>
+
+<section id="notes" class="band alt"><div class="wrap two">
 <div><h2>Notes</h2><p class="k">A reading list and a translated note on arithmetic dynamics.</p></div>
 <div class="cards">
 {% for post in site.posts %}<div class="card"><p class="k">{{ post.date | date: "%-d %B %Y" }}</p><h3>{{ post.title }}</h3><p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 35 }}</p><a href="{{ post.url | relative_url }}">Read</a></div>
 {% endfor %}</div>
 </div></section>
 
-<section id="contact" class="band alt"><div class="wrap two">
+<section id="contact" class="band"><div class="wrap two">
 <div><h2>Contact</h2></div>
 <div>
 <p class="lead">wishcow at gmail dot com<br>wishcow at telhai dot ac dot il</p>

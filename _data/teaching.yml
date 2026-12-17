@@ -1,0 +1,52 @@
+# Lecture courses. Semesters: a = fall, b = spring; the year is the one in which
+# the academic year ends (2018a = fall 2017, 2018b = spring 2018).
+# Group each course by audience, oldest semester first.
+- course: "Calculus 1"
+  audiences:
+    - {who: "Life sciences", terms: "2018a, 2019a, 2020a"}
+    - {who: "Computer science (extended)", terms: "2021a, 2025a"}
+- course: "Calculus 2"
+  audiences:
+    - {who: "Life sciences", terms: "2018b, 2019b, 2022b"}
+    - {who: "Computer science (extended)", terms: "2020a, 2025a"}
+- course: "Introduction to calculus"
+  audiences:
+    - {who: "Life sciences (extended)", terms: "2022a"}
+    - {who: "Computer science", terms: "2025a"}
+- course: "Linear algebra"
+  audiences:
+    - {who: "Computer science", terms: "2018b, 2019b, 2020b, 2022a"}
+    - {who: "Biology", terms: "2022a, 2025a"}
+    - {who: "Economics", terms: "2023a, 2027a"}
+    - {who: "Mathematics education (Linear algebra 1 and 2)", terms: "2021a, 2021b"}
+- course: "Discrete mathematics"
+  audiences:
+    - {who: "Computer science", terms: "2021a, 2021b, 2022a, 2022b, 2023a, 2023b, 2024a"}
+    - {who: "Biology", terms: "2025b, 2026b, 2027b"}
+- course: "Modern algebra"
+  audiences:
+    - {who: "Computer science", terms: "2018a, 2019b, 2020b, 2021a, 2022a, 2023a, 2023b, 2027a, 2027b"}
+- course: "Logic"
+  audiences:
+    - {who: "Computer science", terms: "2023a, 2024a, 2024b, 2025a, 2025b"}
+- course: "Introduction to probability"
+  audiences:
+    - {who: "Computer science", terms: "2023b, 2024b"}
+- course: "Topics in computability and complexity"
+  audiences:
+    - {who: "Computer science", terms: "2026b, 2027b"}
+- course: "Differential equations"
+  audiences:
+    - {who: "Life sciences", terms: "2023b"}
+- course: "Numerical methods"
+  audiences:
+    - {who: "Water sciences", terms: "2023b"}
+- course: "Fourier analysis"
+  audiences:
+    - {who: "Mathematics education", terms: "2024b"}
+- course: "Selected topics in mathematics"
+  audiences:
+    - {who: "Mathematics education", terms: "2024a"}
+- course: "Software project"
+  audiences:
+    - {who: "Computer science", terms: "2018b"}
