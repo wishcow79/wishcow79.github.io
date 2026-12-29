@@ -88,8 +88,8 @@ redirect_from:
 {% endfor %}</ul>
 </div></section>
 
-<section id="notes" class="band"><div class="wrap two">
-<div><h2>Notes</h2><p class="k">A reading list and a translated note on arithmetic dynamics.</p></div>
+<section id="posts" class="band"><span id="notes"></span><div class="wrap two">
+<div><h2>Posts</h2><p class="k">A reading list and a translated note on arithmetic dynamics.</p></div>
 <div class="cards">
 {% for post in site.posts %}<div class="card"><p class="k">{{ post.date | date: "%-d %B %Y" }}</p><h3>{{ post.title }}</h3><p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 35 }}</p><a href="{{ post.url | relative_url }}">Read</a></div>
 {% endfor %}</div>
