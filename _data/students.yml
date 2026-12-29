@@ -1,0 +1,10 @@
+# Students being advised, current first.
+# Fields: name, institution; optional: institution_url, degree, topic, years, coadvisor, coadvisor_url.
+# Optional fields that are left out are simply not shown.
+- name: "Adi Zimerman"
+  institution: "Technion – Israel Institute of Technology"
+  institution_url: "https://www.technion.ac.il/en/"
+  degree: "MSc"
+  topic: "Arithmetic Dynamics in Characteristic 2"
+  coadvisor: "Danny Neftin"
+  coadvisor_url: "https://neftin.net.technion.ac.il/"
